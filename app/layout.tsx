@@ -38,6 +38,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <a href="#main" className="btn btn-primary sr-only focus:not-sr-only focus:!fixed focus:left-3 focus:top-3 focus:z-[60]">
           Skip to content
         </a>
+        <p className="bg-mist px-4 py-2 text-center text-sm font-semibold text-navy">
+          Design prototype, not the official KSA store. No orders are taken here.{" "}
+          <a href="https://www.ksanep.com/" className="whitespace-nowrap underline underline-offset-2">
+            Visit ksanep.com
+          </a>
+        </p>
         <Header />
         <main id="main" tabIndex={-1} className="outline-none">
           {children}

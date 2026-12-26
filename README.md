@@ -77,7 +77,7 @@ Product names, descriptions, benefits and directions are edited in `scripts/edit
 
 | Area | In this prototype |
 | --- | --- |
-| Checkout | Validates the form, then shows "No real order was placed". Nothing is sent or stored |
+| Checkout | Locked sample details, then "No real order was placed". Real details are not collected, so a public copy does not look like phishing |
 | Payment | Cash on delivery can be selected. Digital wallets show as "Coming soon". No gateway |
 | Cart and wishlist | Saved in this browser only (localStorage). No accounts |
 | Stock and prices | A fixed snapshot. `stockQuantity` is left empty; no quantities are invented |

@@ -20,12 +20,12 @@ const VALIDATORS: Record<Field, (value: string) => string> = {
   address: (v) => (v.length >= 5 ? "" : "Enter a street, tole or landmark we can find."),
 };
 
-const FIELDS: { name: Field; label: string; type: string; autoComplete: string; inputMode?: "tel" | "email"; optional?: boolean }[] = [
-  { name: "name", label: "Full name", type: "text", autoComplete: "name" },
-  { name: "phone", label: "Mobile number", type: "tel", autoComplete: "tel", inputMode: "tel" },
-  { name: "email", label: "Email", type: "email", autoComplete: "email", inputMode: "email", optional: true },
-  { name: "city", label: "City or district", type: "text", autoComplete: "address-level2" },
-  { name: "address", label: "Delivery address", type: "text", autoComplete: "street-address" },
+const FIELDS: { name: Field; label: string; type: string; autoComplete: string; inputMode?: "tel" | "email"; optional?: boolean; sample: string }[] = [
+  { name: "name", label: "Full name", type: "text", autoComplete: "name", sample: "Sample Customer" },
+  { name: "phone", label: "Mobile number", type: "tel", autoComplete: "tel", inputMode: "tel", sample: "9800000000" },
+  { name: "email", label: "Email", type: "email", autoComplete: "email", inputMode: "email", optional: true, sample: "sample@example.com" },
+  { name: "city", label: "City or district", type: "text", autoComplete: "address-level2", sample: "Kathmandu" },
+  { name: "address", label: "Delivery address", type: "text", autoComplete: "street-address", sample: "Sample Street, Balaju" },
 ];
 
 interface Summary {
@@ -131,6 +131,7 @@ export function CheckoutForm() {
           <h2 id="details-title" className="display text-3xl">
             Your details
           </h2>
+          <p className="text-slate">Sample details are filled in and locked. This prototype does not take real information.</p>
           {FIELDS.map((field) => (
             <div key={field.name}>
               <label htmlFor={field.name} className="mb-1 block font-semibold">
@@ -142,7 +143,9 @@ export function CheckoutForm() {
                 name={field.name}
                 type={field.type}
                 inputMode={field.inputMode}
-                autoComplete={field.autoComplete}
+                autoComplete="off"
+                defaultValue={field.sample}
+                readOnly
                 required={!field.optional}
                 aria-invalid={Boolean(errors[field.name])}
                 aria-describedby={errors[field.name] ? `${field.name}-error` : undefined}
@@ -160,7 +163,7 @@ export function CheckoutForm() {
             <label htmlFor="note" className="mb-1 block font-semibold">
               Order note <span className="font-normal text-slate">(optional)</span>
             </label>
-            <textarea id="note" name="note" rows={3} className="field" />
+            <textarea id="note" name="note" rows={3} readOnly defaultValue="Sample order note" className="field" />
           </div>
         </section>
 
@@ -202,7 +205,7 @@ export function CheckoutForm() {
         <button type="submit" className="btn btn-primary w-full">
           Place demo order
         </button>
-        <p className="text-sm text-slate">This is a prototype. No order is placed and nothing you type leaves your phone.</p>
+        <p className="text-sm text-slate">This is a prototype. No order is placed and nothing is sent.</p>
       </aside>
     </form>
   );
