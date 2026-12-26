@@ -1,0 +1,3049 @@
+[
+ {
+  "slug": "cosrx-salicylic-acid-daily-gentle-cleanser",
+  "name": "Salicylic Acid Daily Gentle Cleanser",
+  "brandSlug": "cosrx",
+  "brandName": "COSRX",
+  "categorySlug": "cleansers",
+  "concernSlugs": [],
+  "description": "A creamy foaming cleanser with 0.5% salicylic acid that helps lift excess oil and daily build-up, leaving skin fresh and smooth.",
+  "highlights": [
+   "0.5% salicylic acid",
+   "Willow bark water",
+   "Tea tree leaf oil"
+  ],
+  "benefits": [
+   "Helps remove excess oil and pore-clogging impurities",
+   "Gently exfoliates dead skin cells",
+   "Helps reduce the look of blackheads and whiteheads",
+   "Helps improve rough, uneven texture",
+   "Glycerin helps keep skin hydrated"
+  ],
+  "howToUse": [
+   "Wet your face with lukewarm water.",
+   "Lather a moderate amount between your palms.",
+   "Massage gently, avoiding the eye area.",
+   "Rinse well and follow with moisturiser.",
+   "Start once a day or less, depending on how your skin responds."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00082633",
+    "label": "150ml",
+    "price": 1450,
+    "compareAtPrice": 1900,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/cosrx-salicylic-acid-daily-gentle-cleanser-150ml-1.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": true
+     },
+     {
+      "src": "/products/cosrx-salicylic-acid-daily-gentle-cleanser-150ml-2.webp",
+      "width": 750,
+      "height": 750,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/cosrx-salicylic-acid-daily-gentle-cleanser-150ml-3.webp",
+      "width": 750,
+      "height": 750,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "cosrx-low-ph-good-morning-gel-cleanser",
+  "name": "Low pH Good Morning Gel Cleanser",
+  "brandSlug": "cosrx",
+  "brandName": "COSRX",
+  "categorySlug": "cleansers",
+  "concernSlugs": [],
+  "description": "A mildly acidic gel cleanser (about pH 5.3) that clears impurities and oil while helping your moisture barrier stay comfortable.",
+  "highlights": [
+   "pH about 5.3",
+   "Tea tree leaf oil",
+   "Betaine salicylate (BHA)"
+  ],
+  "benefits": [
+   "Removes dirt and excess oil",
+   "Cleanses without a stripped feeling",
+   "Helps keep the skin's natural pH balance",
+   "Gently exfoliates",
+   "Leaves skin soft and refreshed"
+  ],
+  "howToUse": [
+   "Wet your face with lukewarm water.",
+   "Work a small amount into a gentle lather.",
+   "Massage in, avoiding the eye area.",
+   "Rinse well.",
+   "Use morning and evening."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00082505",
+    "label": "150ml",
+    "price": 1450,
+    "compareAtPrice": 1900,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/cosrx-low-ph-good-morning-gel-cleanser-150ml-1.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/cosrx-low-ph-good-morning-gel-cleanser-150ml-2.webp",
+      "width": 500,
+      "height": 500,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "skin1004-centella-ampoule-foam",
+  "name": "Madagascar Centella Ampoule Foam",
+  "brandSlug": "skin1004",
+  "brandName": "SKIN1004",
+  "categorySlug": "cleansers",
+  "concernSlugs": [],
+  "description": "A low pH foam with centella that cleans deep into pores while keeping skin calm and hydrated.",
+  "highlights": [
+   "Centella asiatica",
+   "Low pH",
+   "Coconut-derived cleansers"
+  ],
+  "benefits": [
+   "Cleanses pores and removes impurities",
+   "Helps remove excess oil without stripping",
+   "Calms the look of redness",
+   "Rich, creamy foam with a fresh finish"
+  ],
+  "howToUse": [
+   "Lather a small amount with water in wet hands.",
+   "Massage onto damp skin in circles.",
+   "Rinse well.",
+   "Follow with toner."
+  ],
+  "aliases": [
+   "Centella yellow cleanser"
+  ],
+  "variants": [
+   {
+    "sku": "KS-00063454",
+    "label": "125ml",
+    "price": 1700,
+    "compareAtPrice": 2350,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/skin1004-madagascar-centella-ampoule-foam-125ml-2.webp",
+      "width": 393,
+      "height": 393,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/skin1004-madagascar-centella-ampoule-foam-125ml-1.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "skin1004-tone-brightening-cleansing-gel-foam",
+  "name": "Centella Tone Brightening Cleansing Gel Foam",
+  "brandSlug": "skin1004",
+  "brandName": "SKIN1004",
+  "categorySlug": "cleansers",
+  "concernSlugs": [],
+  "description": "A gentle foam with centella and niacinamide for skin that looks clearer and brighter without feeling tight.",
+  "highlights": [
+   "Centella asiatica",
+   "Niacinamide"
+  ],
+  "benefits": [
+   "Removes dirt, oil and daily impurities",
+   "Helps brighten dull, uneven tone",
+   "Calms the look of redness",
+   "Leaves skin clean, soft and fresh"
+  ],
+  "howToUse": [
+   "Make a rich foam with water in wet hands.",
+   "Massage onto damp skin in circles.",
+   "Rinse well.",
+   "Follow with toner."
+  ],
+  "aliases": [
+   "Centella tone up cleanser",
+   "Centella white cleanser"
+  ],
+  "featuredRank": 28,
+  "variants": [
+   {
+    "sku": "KS-00063453",
+    "label": "125ml",
+    "price": 1850,
+    "compareAtPrice": 2300,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/skin1004-madagascar-centella-tone-brightening-cleansing-gel-foam-125ml-2.webp",
+      "width": 800,
+      "height": 800,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/skin1004-madagascar-centella-tone-brightening-cleansing-gel-foam-125ml-1.webp",
+      "width": 800,
+      "height": 800,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "la-roche-posay-mela-b3-gel-cleanser",
+  "name": "Mela B3 Facial Gel Cleanser",
+  "brandSlug": "la-roche-posay",
+  "brandName": "La Roche-Posay",
+  "categorySlug": "cleansers",
+  "concernSlugs": [
+   "pigmentation"
+  ],
+  "description": "A brightening gel cleanser with Melasyl and niacinamide that lightly exfoliates and helps soften the look of dark spots.",
+  "highlights": [
+   "Melasyl",
+   "Niacinamide"
+  ],
+  "benefits": [
+   "Helps reduce dark spots and uneven tone",
+   "Gently exfoliates for smoother, clearer skin",
+   "Helps maintain the barrier and pH balance",
+   "Non-comedogenic"
+  ],
+  "howToUse": [
+   "Apply to a wet face.",
+   "Massage to a lather.",
+   "Rinse well.",
+   "Use morning and evening."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00054829",
+    "label": "200ml",
+    "price": 4500,
+    "compareAtPrice": 5350,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/la-roche-posay-mela-b3-facial-gel-cleanser-200ml-2.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": true
+     },
+     {
+      "src": "/products/la-roche-posay-mela-b3-facial-gel-cleanser-200ml-1.webp",
+      "width": 815,
+      "height": 1000,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "anua-heartleaf-quercetinol-cleansing-foam",
+  "name": "Heartleaf Quercetinol Pore Deep Cleansing Foam",
+  "brandSlug": "anua",
+  "brandName": "Anua",
+  "categorySlug": "cleansers",
+  "concernSlugs": [],
+  "description": "A heartleaf foam that cleans pores and clears excess oil while keeping skin comfortable.",
+  "highlights": [
+   "Heartleaf extract"
+  ],
+  "benefits": [
+   "Cleanses pores and removes impurities",
+   "Helps control excess oil",
+   "Calms the look of redness",
+   "Leaves skin fresh, not dry"
+  ],
+  "howToUse": [
+   "Take a small amount in wet hands.",
+   "Lather into a foam.",
+   "Massage onto damp skin.",
+   "Rinse well."
+  ],
+  "aliases": [
+   "Anua green cleanser"
+  ],
+  "variants": [
+   {
+    "sku": "KS-anua-heartleaf-quercetinol-pore-deep-cleansing-foam-150ml",
+    "label": "150ml",
+    "price": 1900,
+    "compareAtPrice": 2400,
+    "stockStatus": "out_of_stock",
+    "images": [
+     {
+      "src": "/products/anua-heartleaf-quercetinol-pore-deep-cleansing-foam-150ml-1.webp",
+      "width": 1000,
+      "height": 1100,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "simple-micellar-cleansing-water",
+  "name": "Kind to Skin Micellar Cleansing Water",
+  "brandSlug": "simple",
+  "brandName": "Simple",
+  "categorySlug": "cleansers",
+  "concernSlugs": [],
+  "description": "A no-rinse micellar water that lifts away makeup and the day without harsh rubbing. Free from added perfume and colour.",
+  "highlights": [
+   "Vitamin B3",
+   "Panthenol",
+   "Glycerin"
+  ],
+  "benefits": [
+   "Removes makeup, dirt and daily impurities",
+   "No greasy residue",
+   "Helps keep skin hydrated",
+   "Suitable for sensitive skin"
+  ],
+  "howToUse": [
+   "Soak a cotton pad.",
+   "Wipe gently over face, eyes and lips.",
+   "Repeat with a fresh pad until clean.",
+   "No need to rinse."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00082565",
+    "label": "400ml",
+    "price": 1000,
+    "compareAtPrice": 1550,
+    "stockStatus": "out_of_stock",
+    "images": [
+     {
+      "src": "/products/simple-kind-to-skin-micellar-cleansing-water-400ml-1.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "round-lab-1025-dokdo-toner",
+  "name": "1025 Dokdo Toner",
+  "brandSlug": "round-lab",
+  "brandName": "Round Lab",
+  "categorySlug": "toners",
+  "concernSlugs": [],
+  "description": "A watery toner with mineral-rich deep sea water that gently clears surface build-up and hydrates without stickiness.",
+  "highlights": [
+   "Ulleungdo deep sea water",
+   "Panthenol",
+   "Allantoin"
+  ],
+  "benefits": [
+   "Light hydration",
+   "Gently exfoliates dead skin cells",
+   "Helps soothe the skin",
+   "Suitable for all skin types, including sensitive"
+  ],
+  "howToUse": [
+   "Apply after cleansing.",
+   "Swipe with a cotton pad or pat in with your palms.",
+   "Follow with serum and moisturiser.",
+   "Use morning and evening."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00082504",
+    "label": "200ml",
+    "price": 2450,
+    "compareAtPrice": 3100,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/round-lab-1025-dokdo-toner-200ml-1.webp",
+      "width": 1000,
+      "height": 1000,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/round-lab-1025-dokdo-toner-200ml-3.webp",
+      "width": 939,
+      "height": 939,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "im-from-rice-toner",
+  "name": "Rice Toner (new version)",
+  "brandSlug": "im-from",
+  "brandName": "I'm From",
+  "categorySlug": "toners",
+  "concernSlugs": [],
+  "description": "A two-layer toner with 77.78% rice extract that hydrates deeply and helps dull skin look brighter and smoother.",
+  "highlights": [
+   "77.78% rice extract"
+  ],
+  "benefits": [
+   "Hydrates and softens",
+   "Helps brighten dull, uneven tone",
+   "Smooths the look of texture",
+   "Supports the skin barrier"
+  ],
+  "howToUse": [
+   "Shake well.",
+   "Apply after cleansing with hands or a cotton pad.",
+   "Pat until absorbed.",
+   "Follow with serum and moisturiser."
+  ],
+  "aliases": [],
+  "featuredRank": 2,
+  "variants": [
+   {
+    "sku": "KS-im-from-rice-toner-150ml-new-version",
+    "label": "150ml",
+    "price": 2200,
+    "compareAtPrice": 3600,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/im-from-rice-toner-150ml-new-version-3.webp",
+      "width": 362,
+      "height": 453,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/im-from-rice-toner-150ml-new-version-1.webp",
+      "width": 994,
+      "height": 994,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "anua-rice-70-glow-milky-toner",
+  "name": "Rice 70 Glow Milky Toner",
+  "brandSlug": "anua",
+  "brandName": "Anua",
+  "categorySlug": "toners",
+  "concernSlugs": [
+   "ageing"
+  ],
+  "optionName": "Size",
+  "description": "A light milky toner with rice bran water and niacinamide for soft, hydrated, more radiant-looking skin.",
+  "highlights": [
+   "Rice bran water",
+   "Niacinamide",
+   "Ceramides"
+  ],
+  "benefits": [
+   "Lasting hydration without stickiness",
+   "Helps brighten dull, uneven tone",
+   "Helps balance excess oil",
+   "Supports the barrier with ceramides",
+   "Softens dry, rough skin"
+  ],
+  "howToUse": [
+   "Apply after cleansing, morning and evening.",
+   "Pat on with your palms or a cotton pad.",
+   "Follow with serum and moisturiser.",
+   "Finish with sunscreen in the morning."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00082501",
+    "label": "150ml",
+    "price": 2200,
+    "compareAtPrice": 2650,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/anua-rice-70-glow-milky-toner-250ml-1.webp",
+      "width": 1000,
+      "height": 1000,
+      "whiteBackground": false
+     }
+    ]
+   },
+   {
+    "sku": "KS-00082500",
+    "label": "250ml",
+    "price": 2600,
+    "compareAtPrice": 3450,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/anua-rice-70-glow-milky-toner-250ml-1.webp",
+      "width": 1000,
+      "height": 1000,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "beauty-of-joseon-replenishing-rice-milk",
+  "name": "Glow Replenishing Rice Milk",
+  "brandSlug": "beauty-of-joseon",
+  "brandName": "Beauty of Joseon",
+  "categorySlug": "toners",
+  "concernSlugs": [],
+  "description": "A two-layer milky toner that hydrates while helping keep shine in check.",
+  "highlights": [
+   "Rice extract",
+   "Rice amino acids"
+  ],
+  "benefits": [
+   "Deep, light hydration",
+   "Helps balance oil and reduce shine",
+   "Helps refine the look of pores",
+   "Smoother, softer texture"
+  ],
+  "howToUse": [
+   "Shake well to combine the layers.",
+   "Apply after cleansing with palms or a cotton pad.",
+   "Pat until absorbed.",
+   "Use morning and evening."
+  ],
+  "aliases": [
+   "BOJ rice milk"
+  ],
+  "variants": [
+   {
+    "sku": "KS-00082568",
+    "label": "150ml",
+    "price": 2150,
+    "compareAtPrice": 2650,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/beauty-of-joseon-glow-replenishing-rice-milk-150ml-2.webp",
+      "width": 750,
+      "height": 750,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/beauty-of-joseon-glow-replenishing-rice-milk-150ml-1.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "numbuzin-no9-nad-pdrn-glow-toner",
+  "name": "No.9 NAD+ PDRN Glow Boosting Toner",
+  "brandSlug": "numbuzin",
+  "brandName": "numbuzin",
+  "categorySlug": "toners",
+  "concernSlugs": [
+   "ageing"
+  ],
+  "description": "An essence-like toner with NAD+, salmon PDRN and peptides that leaves skin looking plump and luminous.",
+  "highlights": [
+   "NAD+",
+   "Salmon PDRN",
+   "50 peptides"
+  ],
+  "benefits": [
+   "Deeply hydrates",
+   "Helps improve the look of elasticity",
+   "Smooths the look of texture",
+   "Supports the barrier with ceramides"
+  ],
+  "howToUse": [
+   "Apply after cleansing.",
+   "Pat on with hands or a cotton pad.",
+   "Follow with serum and moisturiser.",
+   "Use morning and evening."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00071263",
+    "label": "150ml",
+    "price": 2600,
+    "compareAtPrice": 3700,
+    "stockStatus": "out_of_stock",
+    "images": [
+     {
+      "src": "/products/numbuzin-no9-nad-pdrn-glow-boosting-toner-150ml-1.webp",
+      "width": 800,
+      "height": 800,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/numbuzin-no9-nad-pdrn-glow-boosting-toner-150ml-2.webp",
+      "width": 1000,
+      "height": 1000,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "skin1004-tone-brightening-boosting-toner",
+  "name": "Centella Tone Brightening Boosting Toner",
+  "brandSlug": "skin1004",
+  "brandName": "SKIN1004",
+  "categorySlug": "toners",
+  "concernSlugs": [],
+  "description": "A daily exfoliating toner with centella and mild PHA/AHA to calm, smooth and brighten.",
+  "highlights": [
+   "Centella asiatica",
+   "PHA / AHA"
+  ],
+  "benefits": [
+   "Calms the look of redness",
+   "Gently removes dead skin cells",
+   "Helps improve brightness and clarity",
+   "Smooths rough texture"
+  ],
+  "howToUse": [
+   "Apply after cleansing with hands or a cotton pad.",
+   "Pat until absorbed.",
+   "Follow with serum and moisturiser.",
+   "Start slowly if your skin is sensitive."
+  ],
+  "aliases": [],
+  "featuredRank": 21,
+  "variants": [
+   {
+    "sku": "KS-skin1004-madagascar-centella-tone-brightening-boosting-toner-210ml",
+    "label": "210ml",
+    "price": 2200,
+    "compareAtPrice": 2800,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/skin1004-madagascar-centella-tone-brightening-boosting-toner-210ml-1.webp",
+      "width": 894,
+      "height": 894,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "beauty-of-joseon-glow-deep-serum",
+  "name": "Glow Deep Serum: Rice + Alpha-Arbutin",
+  "brandSlug": "beauty-of-joseon",
+  "brandName": "Beauty of Joseon",
+  "categorySlug": "serums",
+  "concernSlugs": [],
+  "description": "A light brightening serum with rice bran water and 2% alpha-arbutin for dark spots and dullness.",
+  "highlights": [
+   "2% alpha-arbutin",
+   "Rice bran water",
+   "Niacinamide"
+  ],
+  "benefits": [
+   "Helps improve the look of dark spots and post-acne marks",
+   "Brightens dull, uneven tone",
+   "Helps hydrate and nourish",
+   "Supports the skin barrier"
+  ],
+  "howToUse": [
+   "Apply a few drops after toner.",
+   "Pat until absorbed.",
+   "Follow with moisturiser.",
+   "Use morning and evening, with sunscreen by day."
+  ],
+  "aliases": [
+   "BOJ serum"
+  ],
+  "variants": [
+   {
+    "sku": "KS-00082570",
+    "label": "30ml",
+    "price": 1950,
+    "compareAtPrice": 2400,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/beauty-of-joseon-glow-deep-serum-rice-alpha-arbutin-30ml-1.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": true
+     },
+     {
+      "src": "/products/beauty-of-joseon-glow-deep-serum-rice-alpha-arbutin-30ml-3.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "la-roche-posay-mela-b3-dark-spot-serum",
+  "name": "Mela B3 Dark Spot Serum",
+  "brandSlug": "la-roche-posay",
+  "brandName": "La Roche-Posay",
+  "categorySlug": "serums",
+  "concernSlugs": [
+   "pigmentation",
+   "ageing"
+  ],
+  "description": "A lightweight serum with Melasyl and 10% niacinamide that works on stubborn dark spots and uneven tone.",
+  "highlights": [
+   "Melasyl",
+   "10% niacinamide"
+  ],
+  "benefits": [
+   "Helps visibly reduce dark spots",
+   "Targets post-acne marks, sun spots and uneven tone",
+   "Helps improve clarity",
+   "Light texture"
+  ],
+  "howToUse": [
+   "Apply 2 to 3 drops after cleansing.",
+   "Massage until absorbed.",
+   "Follow with moisturiser.",
+   "Use morning and evening, with sunscreen by day."
+  ],
+  "aliases": [],
+  "featuredRank": 23,
+  "variants": [
+   {
+    "sku": "KS-la-roche-posay-mela-b3-dark-spot-serum-30ml",
+    "label": "30ml",
+    "price": 6500,
+    "compareAtPrice": 8000,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/la-roche-posay-mela-b3-dark-spot-serum-30ml-2.webp",
+      "width": 720,
+      "height": 720,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "la-roche-posay-effaclar-serum",
+  "name": "Effaclar Serum",
+  "brandSlug": "la-roche-posay",
+  "brandName": "La Roche-Posay",
+  "categorySlug": "serums",
+  "concernSlugs": [
+   "acne"
+  ],
+  "description": "An exfoliating serum with salicylic acid, glycolic acid, LHA and niacinamide for breakout-prone, congested skin.",
+  "highlights": [
+   "Salicylic acid",
+   "Glycolic acid",
+   "LHA",
+   "Niacinamide"
+  ],
+  "benefits": [
+   "Targets blemishes, blackheads and clogged pores",
+   "Smooths texture",
+   "Helps reduce post-blemish marks",
+   "Helps control oil and refine pores"
+  ],
+  "howToUse": [
+   "Apply a few drops in the evening after cleansing, avoiding the eyes.",
+   "Follow with moisturiser.",
+   "Start 2 to 3 times a week and build up.",
+   "Always wear sunscreen in the morning."
+  ],
+  "aliases": [],
+  "featuredRank": 4,
+  "variants": [
+   {
+    "sku": "KS-00054834",
+    "label": "30ml",
+    "price": 3800,
+    "compareAtPrice": 5950,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/la-roche-posay-effaclar-serum-30ml-1.webp",
+      "width": 600,
+      "height": 600,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/la-roche-posay-effaclar-serum-30ml-2.webp",
+      "width": 400,
+      "height": 400,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "la-roche-posay-hyalu-b5-serum",
+  "name": "Hyalu B5 Serum",
+  "brandSlug": "la-roche-posay",
+  "brandName": "La Roche-Posay",
+  "categorySlug": "serums",
+  "concernSlugs": [
+   "ageing"
+  ],
+  "description": "A deeply hydrating serum with hyaluronic acid, vitamin B5 and madecassoside to plump skin and support its barrier.",
+  "highlights": [
+   "Hyaluronic acid",
+   "Vitamin B5",
+   "Madecassoside"
+  ],
+  "benefits": [
+   "Intensely hydrates and plumps",
+   "Helps reduce the look of fine lines",
+   "Helps strengthen the barrier",
+   "Leaves skin soft and supple"
+  ],
+  "howToUse": [],
+  "aliases": [],
+  "featuredRank": 3,
+  "variants": [
+   {
+    "sku": "KS-00054830",
+    "label": "30ml",
+    "price": 5500,
+    "compareAtPrice": 7950,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/la-roche-posay-hyalu-b5-serum-30ml-3.webp",
+      "width": 697,
+      "height": 697,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "anua-niacinamide-txa-dark-spot-serum",
+  "name": "Niacinamide 10% + TXA 4% Serum",
+  "brandSlug": "anua",
+  "brandName": "Anua",
+  "categorySlug": "serums",
+  "concernSlugs": [
+   "pigmentation",
+   "acne"
+  ],
+  "description": "A targeted serum with niacinamide and tranexamic acid to help fade dark spots and even out tone.",
+  "highlights": [
+   "10% niacinamide",
+   "4% tranexamic acid"
+  ],
+  "benefits": [
+   "Helps fade dark spots and post-acne marks",
+   "Brightens uneven tone",
+   "Helps control oil and refine pores",
+   "Non-comedogenic"
+  ],
+  "howToUse": [
+   "Apply 1 to 2 drops after toner.",
+   "Pat until absorbed.",
+   "Follow with moisturiser, and sunscreen in the morning."
+  ],
+  "aliases": [
+   "Anua TXA serum",
+   "Anua red serum"
+  ],
+  "featuredRank": 12,
+  "variants": [
+   {
+    "sku": "KS-anua-niacinamide-10-txa-4-dark-spot-correcting-serum-30ml",
+    "label": "30ml",
+    "price": 2550,
+    "compareAtPrice": 3150,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/anua-niacinamide-10-txa-4-dark-spot-correcting-serum-30ml-1.webp",
+      "width": 894,
+      "height": 894,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "anua-azelaic-acid-redness-serum",
+  "name": "Azelaic Acid 10 Hyaluron Soothing Serum",
+  "brandSlug": "anua",
+  "brandName": "Anua",
+  "categorySlug": "serums",
+  "concernSlugs": [
+   "pigmentation",
+   "acne",
+   "ageing"
+  ],
+  "description": "A gentle serum with 10% azelaic acid to calm redness, help with blemishes and smooth texture.",
+  "highlights": [
+   "10% azelaic acid",
+   "Hyaluronic acid",
+   "Centella"
+  ],
+  "benefits": [
+   "Helps reduce redness",
+   "Targets blemishes and clogged pores",
+   "Helps fade post-acne marks",
+   "Hydrates and soothes",
+   "Non-comedogenic"
+  ],
+  "howToUse": [
+   "Apply 1 to 2 drops after toner.",
+   "Pat until absorbed.",
+   "Follow with moisturiser, and sunscreen in the morning."
+  ],
+  "aliases": [
+   "Anua green serum"
+  ],
+  "featuredRank": 19,
+  "variants": [
+   {
+    "sku": "KS-anua-azelaic-acid-10-hyaluron-redness-soothing-serum-30ml",
+    "label": "30ml",
+    "price": 2650,
+    "compareAtPrice": 3300,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/anua-azelaic-acid-10-hyaluron-redness-soothing-serum-30ml-1.webp",
+      "width": 1000,
+      "height": 1000,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "medicube-pdrn-pink-peptide-serum",
+  "name": "PDRN Pink Peptide Serum",
+  "brandSlug": "medicube",
+  "brandName": "Medicube",
+  "categorySlug": "serums",
+  "concernSlugs": [
+   "pigmentation",
+   "ageing"
+  ],
+  "description": "A light jelly serum with PDRN, peptides and niacinamide for hydrated, bouncy, glowing skin.",
+  "highlights": [
+   "PDRN",
+   "Peptides",
+   "Niacinamide"
+  ],
+  "benefits": [
+   "Supports the skin's repair",
+   "Helps improve elasticity and firmness",
+   "Brightens dull, uneven tone",
+   "Smooth, non-sticky glow"
+  ],
+  "howToUse": [
+   "Apply 1 to 2 pumps after toner.",
+   "Pat until absorbed.",
+   "Follow with moisturiser.",
+   "Use morning and evening."
+  ],
+  "aliases": [],
+  "featuredRank": 24,
+  "variants": [
+   {
+    "sku": "KS-00054685",
+    "label": "30ml",
+    "price": 2350,
+    "compareAtPrice": 3150,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/medicube-pdrn-pink-peptide-serum-30ml-1.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/medicube-pdrn-pink-peptide-serum-30ml-2.webp",
+      "width": 800,
+      "height": 800,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "skin1004-tone-brightening-capsule-ampoule",
+  "name": "Centella Tone Brightening Capsule Ampoule",
+  "brandSlug": "skin1004",
+  "brandName": "SKIN1004",
+  "categorySlug": "serums",
+  "concernSlugs": [
+   "pigmentation",
+   "ageing"
+  ],
+  "optionName": "Size",
+  "description": "A light ampoule with centella, niacinamide and tranexamic acid for clearer, calmer, more even-looking skin.",
+  "highlights": [
+   "Centella asiatica",
+   "Niacinamide",
+   "Tranexamic acid"
+  ],
+  "benefits": [
+   "Helps brighten dull, uneven tone",
+   "Helps fade post-acne marks",
+   "Soothes redness",
+   "Fast-absorbing, non-sticky"
+  ],
+  "howToUse": [
+   "Apply 2 to 3 drops after toner.",
+   "Pat until absorbed.",
+   "Follow with moisturiser.",
+   "Use morning and evening."
+  ],
+  "aliases": [
+   "Centella serum",
+   "Centella white serum"
+  ],
+  "featuredRank": 9,
+  "variants": [
+   {
+    "sku": "KS-skin1004-madagascar-centella-tone-brightening-capsule-ampoule-30ml",
+    "label": "30ml",
+    "price": 1100,
+    "compareAtPrice": 1700,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/skin1004-madagascar-centella-tone-brightening-capsule-ampoule-50ml-1.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": false
+     }
+    ]
+   },
+   {
+    "sku": "KS-skin1004-madagascar-centella-tone-brightening-capsule-ampoule-50ml",
+    "label": "50ml",
+    "price": 1650,
+    "compareAtPrice": 2500,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/skin1004-madagascar-centella-tone-brightening-capsule-ampoule-50ml-1.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": false
+     }
+    ]
+   },
+   {
+    "sku": "KS-skin1004-madagascar-centella-tone-brightening-capsule-ampoule-100ml",
+    "label": "100ml",
+    "price": 2250,
+    "compareAtPrice": 3200,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/skin1004-madagascar-centella-tone-brightening-capsule-ampoule-100ml-1.webp",
+      "width": 800,
+      "height": 800,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "purito-txa-niacinamide-serum",
+  "name": "TXA Niacinamide Serum",
+  "brandSlug": "purito-seoul",
+  "brandName": "Purito Seoul",
+  "categorySlug": "serums",
+  "concernSlugs": [
+   "pigmentation",
+   "acne"
+  ],
+  "description": "A gentle serum with 5% niacinamide and 3% tranexamic acid to even tone and soften dark spots.",
+  "highlights": [
+   "5% niacinamide",
+   "3% tranexamic acid"
+  ],
+  "benefits": [
+   "Helps fade dark spots and post-acne marks",
+   "Brightens uneven tone",
+   "Helps control oil and refine pores",
+   "Light and non-comedogenic"
+  ],
+  "howToUse": [
+   "Apply 1 to 2 drops after toner.",
+   "Pat until absorbed.",
+   "Follow with moisturiser.",
+   "Use sunscreen in the morning."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-purito-txa-niacinamide-serum-30ml",
+    "label": "30ml",
+    "price": 1850,
+    "compareAtPrice": 2900,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/purito-txa-niacinamide-serum-30ml-1.webp",
+      "width": 1192,
+      "height": 1192,
+      "whiteBackground": true
+     },
+     {
+      "src": "/products/purito-txa-niacinamide-serum-30ml-2.webp",
+      "width": 716,
+      "height": 716,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "celimax-vita-a-retinol-shot-serum",
+  "name": "The Vita-A Retinol Shot Tightening Serum",
+  "brandSlug": "celimax",
+  "brandName": "Celimax",
+  "categorySlug": "serums",
+  "concernSlugs": [
+   "pigmentation",
+   "ageing"
+  ],
+  "description": "A retinol serum that helps smooth the look of texture, pores and fine lines.",
+  "highlights": [
+   "Retinol"
+  ],
+  "benefits": [
+   "Smooths uneven-looking texture",
+   "Reduces the look of visible pores",
+   "Improves the look of fine lines",
+   "Supports firmer-looking skin"
+  ],
+  "howToUse": [
+   "Apply a little to clean, dry skin in the evening.",
+   "Start 2 to 3 times a week and build up.",
+   "Follow with moisturiser.",
+   "Avoid strong exfoliating acids at first.",
+   "Wear sunscreen every morning."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00071268",
+    "label": "30ml",
+    "price": 2050,
+    "compareAtPrice": 2700,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/celimax-the-vita-a-retinol-shot-tightening-serum-30ml-3.webp",
+      "width": 1080,
+      "height": 1080,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/celimax-the-vita-a-retinol-shot-tightening-serum-30ml-1.webp",
+      "width": 800,
+      "height": 800,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "dalba-white-truffle-first-spray-serum",
+  "name": "White Truffle First Spray Serum",
+  "brandSlug": "dalba",
+  "brandName": "d'Alba",
+  "categorySlug": "serums",
+  "concernSlugs": [],
+  "optionName": "Size",
+  "description": "A two-layer serum mist with Italian white truffle that refreshes skin and revives makeup through the day.",
+  "highlights": [
+   "White truffle extract"
+  ],
+  "benefits": [
+   "Instant hydration",
+   "Boosts natural-looking radiance",
+   "Refreshes dry or cakey makeup",
+   "Easy to carry and use any time"
+  ],
+  "howToUse": [
+   "Shake well to mix the layers.",
+   "Close your eyes and mist evenly.",
+   "Use after skincare or over makeup."
+  ],
+  "aliases": [
+   "dalba mist"
+  ],
+  "variants": [
+   {
+    "sku": "KS-00076224",
+    "label": "50ml",
+    "price": 2000,
+    "compareAtPrice": 2500,
+    "stockStatus": "out_of_stock",
+    "images": [
+     {
+      "src": "/products/dalba-white-truffle-first-spray-serum-50ml-dalba-1.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/dalba-white-truffle-first-spray-serum-50ml-dalba-3.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": false
+     }
+    ]
+   },
+   {
+    "sku": "KS-00076225",
+    "label": "100ml",
+    "price": 2900,
+    "compareAtPrice": 3700,
+    "stockStatus": "out_of_stock",
+    "images": [
+     {
+      "src": "/products/dalba-white-truffle-first-spray-serum-100ml-dalba-1.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/dalba-white-truffle-first-spray-serum-100ml-dalba-2.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "beauty-of-joseon-dynasty-cream",
+  "name": "Dynasty Cream",
+  "brandSlug": "beauty-of-joseon",
+  "brandName": "Beauty of Joseon",
+  "categorySlug": "moisturisers",
+  "concernSlugs": [],
+  "description": "A rich, comfortable daily cream with rice bran water and ginseng for a dewy, well-hydrated finish.",
+  "highlights": [
+   "Rice bran water",
+   "Ginseng root water",
+   "Squalane"
+  ],
+  "benefits": [
+   "Deep, long-lasting hydration",
+   "Helps maintain the moisture barrier",
+   "Helps improve uneven tone and texture",
+   "Layers well under makeup"
+  ],
+  "howToUse": [
+   "Apply after cleansing, toner and serum.",
+   "Spread over face and neck and pat in.",
+   "Use morning and evening.",
+   "Finish with sunscreen in the morning."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00082569",
+    "label": "50ml",
+    "price": 2450,
+    "compareAtPrice": 3050,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/beauty-of-joseon-dynasty-cream-50ml-1.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/beauty-of-joseon-dynasty-cream-50ml-2.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "clinique-dramatically-different-moisturizing-gel",
+  "name": "Dramatically Different Moisturizing Gel",
+  "brandSlug": "clinique",
+  "brandName": "Clinique",
+  "categorySlug": "moisturisers",
+  "concernSlugs": [
+   "ageing"
+  ],
+  "description": "An oil-free gel moisturiser that hydrates oily and combination skin without feeling greasy.",
+  "highlights": [
+   "Oil-free",
+   "Fragrance-free"
+  ],
+  "benefits": [
+   "Light hydration",
+   "Helps maintain the skin barrier",
+   "Helps balance oil",
+   "Absorbs fast with no stickiness"
+  ],
+  "howToUse": [
+   "Apply after cleansing and serum.",
+   "Spread over face and neck.",
+   "Use morning and evening."
+  ],
+  "aliases": [],
+  "featuredRank": 7,
+  "variants": [
+   {
+    "sku": "KS-00055394",
+    "label": "125ml",
+    "price": 3850,
+    "compareAtPrice": 5050,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/clinique-dramatically-different-moisturizing-gel-125ml-2.webp",
+      "width": 761,
+      "height": 761,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/clinique-dramatically-different-moisturizing-gel-125ml-3.webp",
+      "width": 757,
+      "height": 757,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "clinique-moisture-surge-100h",
+  "name": "Moisture Surge 100H Auto-Replenishing Hydrator",
+  "brandSlug": "clinique",
+  "brandName": "Clinique",
+  "categorySlug": "moisturisers",
+  "concernSlugs": [
+   "ageing"
+  ],
+  "description": "A refreshing oil-free gel cream with aloe, hyaluronic acid and vitamins C and E.",
+  "highlights": [
+   "Aloe bioferment",
+   "Hyaluronic acid",
+   "Vitamins C and E"
+  ],
+  "benefits": [
+   "Up to 100 hours of hydration",
+   "Plumps and smooths",
+   "Helps strengthen the moisture barrier",
+   "Light, fragrance-free texture"
+  ],
+  "howToUse": [
+   "Apply after serum or essence.",
+   "Spread over face and neck.",
+   "Use morning and evening."
+  ],
+  "aliases": [],
+  "featuredRank": 8,
+  "variants": [
+   {
+    "sku": "KS-00055392",
+    "label": "50ml",
+    "price": 4200,
+    "compareAtPrice": 6200,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/clinique-moisture-surge-100h-auto-replenishing-hydrator-50ml-1.webp",
+      "width": 800,
+      "height": 800,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "dr-althea-147-barrier-cream",
+  "name": "147 Barrier Cream",
+  "brandSlug": "dr-althea",
+  "brandName": "Dr. Althea",
+  "categorySlug": "moisturisers",
+  "concernSlugs": [
+   "acne",
+   "ageing"
+  ],
+  "description": "A nourishing cream with ceramides and panthenol for dry or irritated skin.",
+  "highlights": [
+   "Ceramides",
+   "Panthenol"
+  ],
+  "benefits": [
+   "Helps strengthen the skin barrier",
+   "Long-lasting hydration",
+   "Soothes dryness",
+   "Rich but not sticky"
+  ],
+  "howToUse": [
+   "Apply after serum or ampoule.",
+   "Spread over face and neck.",
+   "Use morning and evening, with sunscreen by day."
+  ],
+  "aliases": [],
+  "featuredRank": 16,
+  "variants": [
+   {
+    "sku": "KS-00071146",
+    "label": "50ml",
+    "price": 2500,
+    "compareAtPrice": 3300,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/dr-althea-147-barrier-cream-50ml-1.webp",
+      "width": 1057,
+      "height": 1057,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "purito-oat-in-calming-gel-cream",
+  "name": "Oat In Calming Gel Cream",
+  "brandSlug": "purito-seoul",
+  "brandName": "Purito Seoul",
+  "categorySlug": "moisturisers",
+  "concernSlugs": [
+   "acne",
+   "ageing"
+  ],
+  "description": "A light, soothing gel cream with oat seed water and panthenol. Hydrates without grease.",
+  "highlights": [
+   "Oat seed water",
+   "Panthenol"
+  ],
+  "benefits": [
+   "Soothes sensitive skin",
+   "Light, long-lasting hydration",
+   "Helps strengthen the barrier",
+   "Fast-absorbing, non-sticky"
+  ],
+  "howToUse": [
+   "Apply after serum or essence.",
+   "Spread evenly and pat in.",
+   "Use morning and evening."
+  ],
+  "aliases": [
+   "Purito oat cream"
+  ],
+  "variants": [
+   {
+    "sku": "KS-00050233",
+    "label": "100ml",
+    "price": 2150,
+    "compareAtPrice": 2800,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/purito-seoul-oat-in-calming-gel-cream-100ml-1.webp",
+      "width": 1080,
+      "height": 1080,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "purito-mighty-bamboo-panthenol-cream",
+  "name": "Mighty Bamboo Panthenol Cream",
+  "brandSlug": "purito-seoul",
+  "brandName": "Purito Seoul",
+  "categorySlug": "moisturisers",
+  "concernSlugs": [
+   "ageing"
+  ],
+  "description": "A deeply hydrating cream with bamboo extract and 10% panthenol for a stressed skin barrier.",
+  "highlights": [
+   "Bamboo extract",
+   "10% panthenol"
+  ],
+  "benefits": [
+   "Helps repair the skin barrier",
+   "Helps prevent moisture loss",
+   "Soothes redness",
+   "Non-comedogenic"
+  ],
+  "howToUse": [
+   "Apply after serum or essence.",
+   "Spread evenly and pat in.",
+   "Use morning and evening."
+  ],
+  "aliases": [
+   "Purito bamboo cream"
+  ],
+  "featuredRank": 22,
+  "variants": [
+   {
+    "sku": "KS-purito-seoul-mighty-bamboo-panthenol-cream-100ml",
+    "label": "100ml",
+    "price": 2250,
+    "compareAtPrice": 2800,
+    "stockStatus": "out_of_stock",
+    "images": [
+     {
+      "src": "/products/purito-seoul-mighty-bamboo-panthenol-cream-100ml-1.webp",
+      "width": 962,
+      "height": 962,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "la-roche-posay-cicaplast-baume-b5",
+  "name": "Cicaplast Baume B5+",
+  "brandSlug": "la-roche-posay",
+  "brandName": "La Roche-Posay",
+  "categorySlug": "moisturisers",
+  "concernSlugs": [
+   "ageing"
+  ],
+  "description": "A multi-use repair balm with panthenol, madecassoside and shea butter for dry, irritated skin.",
+  "highlights": [
+   "Panthenol",
+   "Madecassoside",
+   "Shea butter"
+  ],
+  "benefits": [
+   "Helps repair the skin barrier",
+   "Soothes irritation and dryness",
+   "Up to 48 hours of hydration",
+   "Breathable, non-greasy layer"
+  ],
+  "howToUse": [
+   "Apply to clean, dry skin.",
+   "Use on face, body or targeted areas.",
+   "Apply once or twice a day, as the last step."
+  ],
+  "aliases": [],
+  "featuredRank": 25,
+  "variants": [
+   {
+    "sku": "KS-00054837",
+    "label": "100ml",
+    "price": 3700,
+    "compareAtPrice": 4900,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/la-roche-posay-cicaplast-baume-b5-100ml-2.webp",
+      "width": 1000,
+      "height": 1000,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "skin1004-tone-brightening-capsule-cream",
+  "name": "Centella Tone Brightening Capsule Cream",
+  "brandSlug": "skin1004",
+  "brandName": "SKIN1004",
+  "categorySlug": "moisturisers",
+  "concernSlugs": [],
+  "description": "A light daily cream with centella, niacinamide and tranexamic acid to brighten while it hydrates.",
+  "highlights": [
+   "Centella asiatica",
+   "Niacinamide",
+   "Tranexamic acid"
+  ],
+  "benefits": [
+   "Helps brighten dull, uneven tone",
+   "Helps reduce dark spots",
+   "Soothes redness",
+   "Light, non-sticky finish"
+  ],
+  "howToUse": [
+   "Apply as the last step of your routine.",
+   "Spread a little evenly and pat in.",
+   "Use morning and evening."
+  ],
+  "aliases": [
+   "Centella moisturiser"
+  ],
+  "featuredRank": 11,
+  "variants": [
+   {
+    "sku": "KS-skin1004-madagascar-centella-mosturizer-tone-brightening-capsule-cream-75ml",
+    "label": "75ml",
+    "price": 2400,
+    "compareAtPrice": 3000,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/skin1004-madagascar-centella-mosturizer-tone-brightening-capsule-cream-75ml-1.webp",
+      "width": 1000,
+      "height": 1000,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "beauty-of-joseon-relief-sun-rice-probiotics",
+  "name": "Relief Sun: Rice + Probiotics SPF50+ PA++++",
+  "brandSlug": "beauty-of-joseon",
+  "brandName": "Beauty of Joseon",
+  "categorySlug": "sunscreen",
+  "concernSlugs": [],
+  "description": "A creamy sunscreen with 30% rice extract and probiotics. Hydrating, non-greasy, no white cast.",
+  "highlights": [
+   "SPF50+ PA++++",
+   "30% rice extract",
+   "Probiotics"
+  ],
+  "benefits": [
+   "Broad-spectrum protection",
+   "No white cast",
+   "Hydrates and nourishes",
+   "Suitable for sensitive skin"
+  ],
+  "howToUse": [
+   "Apply generously as your last morning step.",
+   "Apply 15 to 30 minutes before sun.",
+   "Reapply every 2 to 3 hours."
+  ],
+  "aliases": [
+   "BOJ sunscreen"
+  ],
+  "variants": [
+   {
+    "sku": "KS-00050227",
+    "label": "50ml",
+    "price": 1850,
+    "compareAtPrice": 2500,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/beauty-of-joseon-relief-sun-rice-probiotics-spf50-pa-50ml-1.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "beauty-of-joseon-relief-sun-aqua-fresh",
+  "name": "Relief Sun Aqua-Fresh: Rice + B5 SPF50+ PA++++",
+  "brandSlug": "beauty-of-joseon",
+  "brandName": "Beauty of Joseon",
+  "categorySlug": "sunscreen",
+  "concernSlugs": [],
+  "description": "A water-light sunscreen with rice extract and panthenol that keeps skin fresh, not heavy.",
+  "highlights": [
+   "SPF50+ PA++++",
+   "Rice extract",
+   "Panthenol"
+  ],
+  "benefits": [
+   "Broad-spectrum protection",
+   "No white cast, non-greasy",
+   "Fast-absorbing",
+   "Especially good for oily and combination skin"
+  ],
+  "howToUse": [
+   "Apply generously as your last morning step.",
+   "Apply 15 to 20 minutes before sun.",
+   "Reapply every 2 to 3 hours as needed."
+  ],
+  "aliases": [
+   "BOJ aqua sunscreen"
+  ],
+  "variants": [
+   {
+    "sku": "KS-beauty-of-joseon-relief-sun-aqua-fresh-rice-b5-spf50-pa-50ml",
+    "label": "50ml",
+    "price": 1850,
+    "compareAtPrice": 2500,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/beauty-of-joseon-relief-sun-aqua-fresh-rice-b5-spf50-pa-50ml-1.webp",
+      "width": 757,
+      "height": 757,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "skin1004-hyalu-cica-water-fit-sun-serum",
+  "name": "Centella Hyalu-Cica Water-Fit Sun Serum",
+  "brandSlug": "skin1004",
+  "brandName": "SKIN1004",
+  "categorySlug": "sunscreen",
+  "concernSlugs": [
+   "pigmentation",
+   "ageing"
+  ],
+  "optionName": "Size",
+  "description": "A serum-light sunscreen with centella and hyaluronic acid for a fresh, dewy finish without white cast.",
+  "highlights": [
+   "SPF50+ PA++++",
+   "Centella asiatica",
+   "Hyaluronic acid"
+  ],
+  "benefits": [
+   "Broad-spectrum protection",
+   "Light and fast-absorbing",
+   "No white cast",
+   "Hydrates and calms sensitive skin"
+  ],
+  "howToUse": [
+   "Apply as your last morning step, to face and neck.",
+   "Apply 15 to 20 minutes before sun.",
+   "Reapply every 2 to 3 hours outdoors."
+  ],
+  "aliases": [
+   "Centella sunscreen"
+  ],
+  "featuredRank": 1,
+  "variants": [
+   {
+    "sku": "KS-skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml",
+    "label": "50ml",
+    "price": 1850,
+    "compareAtPrice": 2400,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml-1.webp",
+      "width": 1000,
+      "height": 1000,
+      "whiteBackground": true
+     }
+    ]
+   },
+   {
+    "sku": "15",
+    "label": "100ml",
+    "price": 2850,
+    "compareAtPrice": 3900,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-100ml-1.webp",
+      "width": 965,
+      "height": 965,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "skin1004-tone-brightening-tone-up-sunscreen",
+  "name": "Centella Tone Brightening Tone-Up Sunscreen SPF50+ PA++++",
+  "brandSlug": "skin1004",
+  "brandName": "SKIN1004",
+  "categorySlug": "sunscreen",
+  "concernSlugs": [
+   "pigmentation",
+   "ageing"
+  ],
+  "description": "A light sunscreen with centella and niacinamide that protects, soothes and gives a natural tone-up finish.",
+  "highlights": [
+   "SPF50+ PA++++",
+   "Centella asiatica",
+   "Niacinamide"
+  ],
+  "benefits": [],
+  "howToUse": [],
+  "aliases": [
+   "Centella tone up sunscreen"
+  ],
+  "featuredRank": 14,
+  "variants": [
+   {
+    "sku": "KS-00063455",
+    "label": "50ml",
+    "price": 1850,
+    "compareAtPrice": 2450,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/skin1004-madagascar-centella-tone-brightening-tone-up-sunscreen-spf50-pa-50ml-2.webp",
+      "width": 800,
+      "height": 800,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "round-lab-birch-juice-tone-up-sunscreen",
+  "name": "Birch Juice Moisturizing Tone-Up Sunscreen SPF50+ PA++++",
+  "brandSlug": "round-lab",
+  "brandName": "Round Lab",
+  "categorySlug": "sunscreen",
+  "concernSlugs": [
+   "pigmentation",
+   "ageing"
+  ],
+  "description": "A hydrating tone-up sunscreen with birch sap and mineral filters for a soft, radiant finish.",
+  "highlights": [
+   "SPF50+ PA++++",
+   "Birch sap",
+   "Zinc oxide, titanium dioxide"
+  ],
+  "benefits": [
+   "Broad-spectrum protection",
+   "Brightens and evens the look of skin",
+   "Hydrates",
+   "Light, non-sticky"
+  ],
+  "howToUse": [
+   "Apply as your last morning step.",
+   "Apply 15 to 20 minutes before sun.",
+   "Reapply every 2 to 3 hours outdoors."
+  ],
+  "aliases": [],
+  "featuredRank": 18,
+  "variants": [
+   {
+    "sku": "KS-00063451",
+    "label": "50ml",
+    "price": 1900,
+    "compareAtPrice": 2700,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/round-lab-birch-juice-moisturizing-tone-up-sunscreen-spf50-pa-50ml-2.webp",
+      "width": 1080,
+      "height": 1080,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/round-lab-birch-juice-moisturizing-tone-up-sunscreen-spf50-pa-50ml-1.webp",
+      "width": 664,
+      "height": 903,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "la-roche-posay-anthelios-oil-control-fluid",
+  "name": "Anthelios UVMune 400 Oil Control Fluid SPF50+",
+  "brandSlug": "la-roche-posay",
+  "brandName": "La Roche-Posay",
+  "categorySlug": "sunscreen",
+  "concernSlugs": [],
+  "description": "A mattifying fluid sunscreen for oily, breakout-prone skin that soaks up shine.",
+  "highlights": [
+   "SPF50+",
+   "Mexoryl 400"
+  ],
+  "benefits": [
+   "UVA and UVB plus ultra-long UVA protection",
+   "Up to 12 hours of oil control",
+   "Reduces the look of pores",
+   "Ultra light, no white cast"
+  ],
+  "howToUse": [
+   "Shake well.",
+   "Apply to face and neck as your last morning step.",
+   "Reapply every 2 to 3 hours."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00054839",
+    "label": "50ml",
+    "price": 3750,
+    "compareAtPrice": 4500,
+    "stockStatus": "out_of_stock",
+    "images": [
+     {
+      "src": "/products/la-roche-posay-anthelios-uvmune-400-oil-control-fluid-spf50-50ml-1.webp",
+      "width": 700,
+      "height": 700,
+      "whiteBackground": true
+     },
+     {
+      "src": "/products/la-roche-posay-anthelios-uvmune-400-oil-control-fluid-spf50-50ml-2.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "la-roche-posay-anthelios-invisible-fluid",
+  "name": "Anthelios Invisible Fluid SPF50+",
+  "brandSlug": "la-roche-posay",
+  "brandName": "La Roche-Posay",
+  "categorySlug": "sunscreen",
+  "concernSlugs": [
+   "pigmentation",
+   "ageing"
+  ],
+  "description": "An ultra-light, invisible fluid with very high UVA and UVB protection for all skin types.",
+  "highlights": [
+   "SPF50+ PA++++"
+  ],
+  "benefits": [
+   "Broad-spectrum protection",
+   "No white cast",
+   "Water, sweat and sand resistant",
+   "Suitable for sensitive skin"
+  ],
+  "howToUse": [
+   "Apply generously as your last morning step.",
+   "Apply 15 to 20 minutes before sun.",
+   "Reapply every 2 to 3 hours outdoors."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-la-roche-posay-anthelios-invisible-fluid-spf50-50ml",
+    "label": "50ml",
+    "price": 3750,
+    "compareAtPrice": 4500,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/la-roche-posay-anthelios-invisible-fluid-spf50-50ml-1.webp",
+      "width": 856,
+      "height": 1126,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/la-roche-posay-anthelios-invisible-fluid-spf50-50ml-2.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "barefaced-sunkissed-tinted-sunscreen",
+  "name": "Sunkissed Tinted Sunscreen SPF50+ PA++++",
+  "brandSlug": "barefaced",
+  "brandName": "Barefaced",
+  "categorySlug": "sunscreen",
+  "concernSlugs": [
+   "pigmentation",
+   "ageing"
+  ],
+  "optionName": "Shade",
+  "description": "A light tinted sunscreen with niacinamide and ceramides that evens the look of skin and keeps it comfortable.",
+  "highlights": [
+   "SPF50+ PA++++",
+   "Niacinamide",
+   "Ceramides"
+  ],
+  "benefits": [
+   "Broad-spectrum protection",
+   "Light tint helps even out tone",
+   "Non-greasy, everyday wear",
+   "Natural finish"
+  ],
+  "howToUse": [
+   "Apply generously as your last morning step.",
+   "Blend over face and neck.",
+   "Reapply every 2 to 3 hours, and after sweating or swimming."
+  ],
+  "aliases": [],
+  "featuredRank": 0,
+  "variants": [
+   {
+    "sku": "KS-00074326",
+    "label": "Light",
+    "price": 1100,
+    "compareAtPrice": 1800,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/barefaced-light-sunkissed-tinted-sunscreen-spf-50-pa-50g-1-crop.webp",
+      "width": 770,
+      "height": 770,
+      "whiteBackground": false
+     }
+    ]
+   },
+   {
+    "sku": "KS-00082503",
+    "label": "Medium",
+    "price": 1100,
+    "compareAtPrice": 1600,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/barefaced-medium-sunkissed-tinted-sunscreen-spf50-pa-50g-2-crop.webp",
+      "width": 600,
+      "height": 600,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "numbuzin-no9-retinal-eye-cream",
+  "name": "No.9 NAD+ Retinal Volumetox Eye Cream",
+  "brandSlug": "numbuzin",
+  "brandName": "numbuzin",
+  "categorySlug": "eye-care",
+  "concernSlugs": [
+   "pigmentation",
+   "ageing",
+   "eye-care"
+  ],
+  "description": "A rich eye cream with NAD+, retinal and peptides for the look of fine lines and dark circles.",
+  "highlights": [
+   "NAD+",
+   "Retinal",
+   "50 peptides"
+  ],
+  "benefits": [
+   "Smooths the look of fine lines",
+   "Helps with the look of dark circles and puffiness",
+   "Hydrates the eye area",
+   "Supports firmer-looking skin"
+  ],
+  "howToUse": [
+   "Apply a little around the eyes after serum.",
+   "Pat until absorbed.",
+   "Start gradually if retinal is new to you.",
+   "Wear sunscreen by day."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00071266",
+    "label": "20ml",
+    "price": 2250,
+    "compareAtPrice": 3200,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/numbuzin-no9-nad-retinal-volumetox-eye-cream-20ml-1.webp",
+      "width": 816,
+      "height": 816,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/numbuzin-no9-nad-retinal-volumetox-eye-cream-20ml-3.webp",
+      "width": 650,
+      "height": 650,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "numbuzin-no9-retinol-eye-cream",
+  "name": "No.9 NAD+ Retinol Volumetox Eye Cream",
+  "brandSlug": "numbuzin",
+  "brandName": "numbuzin",
+  "categorySlug": "eye-care",
+  "concernSlugs": [
+   "pigmentation",
+   "acne",
+   "ageing",
+   "eye-care"
+  ],
+  "description": "A concentrated eye cream with NAD+, retinol and peptides for a smoother, firmer-looking eye area.",
+  "highlights": [
+   "NAD+",
+   "Retinol",
+   "50 peptides"
+  ],
+  "benefits": [
+   "Smooths the look of fine lines",
+   "Helps with the look of dark circles and puffiness",
+   "Hydrates the eye area",
+   "Supports the barrier with ceramides"
+  ],
+  "howToUse": [
+   "Use a little around the orbital area and pat in.",
+   "Start 2 to 3 nights a week.",
+   "Build up as your skin allows.",
+   "Wear sunscreen by day."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00071265",
+    "label": "10ml",
+    "price": 1950,
+    "compareAtPrice": 3000,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/numbuzin-no9-nad-retinol-volumetox-eye-cream-10ml-1.webp",
+      "width": 800,
+      "height": 800,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "beauty-of-joseon-retinal-ginseng-eye-cream",
+  "name": "Eye Cream: Retinal 2% and Ginseng",
+  "brandSlug": "beauty-of-joseon",
+  "brandName": "Beauty of Joseon",
+  "categorySlug": "eye-care",
+  "concernSlugs": [
+   "eye-care"
+  ],
+  "description": "A light eye treatment with retinal and ginseng for fine lines and tired-looking under-eyes.",
+  "highlights": [
+   "Retinal",
+   "Ginseng"
+  ],
+  "benefits": [
+   "Helps reduce fine lines",
+   "Improves elasticity and firmness",
+   "Brightens dark circles",
+   "Light, non-greasy"
+  ],
+  "howToUse": [
+   "Tap a little around the eyes until absorbed.",
+   "Use at night, starting 2 to 3 times a week.",
+   "Wear sunscreen in the morning."
+  ],
+  "aliases": [
+   "BOJ eye cream",
+   "dark circles"
+  ],
+  "variants": [
+   {
+    "sku": "KS-00050236",
+    "label": "",
+    "price": 1950,
+    "compareAtPrice": 2700,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/beauty-of-joseon-eyecream-retinal-2-and-ginseng-1.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "k-secret-retinal-liposome-eye-cream",
+  "name": "Retinal Liposome 4% Eye Cream",
+  "brandSlug": "k-secret-seoul-1988",
+  "brandName": "K-Secret Seoul 1988",
+  "categorySlug": "eye-care",
+  "concernSlugs": [
+   "ageing",
+   "eye-care"
+  ],
+  "description": "A gentle eye cream with retinal liposome, bakuchiol and peptides.",
+  "highlights": [
+   "Retinal liposome",
+   "Bakuchiol",
+   "Peptides"
+  ],
+  "benefits": [
+   "Helps reduce fine lines",
+   "Brightens dark circles",
+   "Improves firmness",
+   "Hydrates without heaviness"
+  ],
+  "howToUse": [
+   "Tap a little around the eyes with your ring finger.",
+   "Use morning and evening, starting slowly if sensitive.",
+   "Wear sunscreen in the morning."
+  ],
+  "aliases": [
+   "K secret eye cream"
+  ],
+  "variants": [
+   {
+    "sku": "KS-00054683",
+    "label": "30ml",
+    "price": 1950,
+    "compareAtPrice": 2500,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/k-secret-seoul-1988-retinal-liposome-4-eye-cream-30ml-k-secret-eyecream-1.webp",
+      "width": 975,
+      "height": 975,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/k-secret-seoul-1988-retinal-liposome-4-eye-cream-30ml-k-secret-eyecream-2.webp",
+      "width": 1000,
+      "height": 1000,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "shiseido-fino-premium-touch-hair-mask",
+  "name": "Fino Premium Touch Hair Mask",
+  "brandSlug": "shiseido-fino",
+  "brandName": "Shiseido Fino",
+  "categorySlug": "hair-care",
+  "concernSlugs": [
+   "hair"
+  ],
+  "description": "A rich Japanese treatment mask that leaves dry, damaged hair softer, shinier and easier to manage.",
+  "highlights": [
+   "Royal jelly extract",
+   "Squalane"
+  ],
+  "benefits": [
+   "Deeply conditions damaged hair",
+   "Helps with roughness and frizz",
+   "Easier detangling",
+   "More shine"
+  ],
+  "howToUse": [
+   "Shampoo and squeeze out water.",
+   "Apply to mid-lengths and ends.",
+   "Leave 3 to 5 minutes, then rinse.",
+   "Use once or twice a week."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00082506",
+    "label": "230g",
+    "price": 1900,
+    "compareAtPrice": 2400,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/shiseido-fino-premium-touch-hair-mask-230g-2.webp",
+      "width": 994,
+      "height": 994,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/shiseido-fino-premium-touch-hair-mask-230g-1.webp",
+      "width": 800,
+      "height": 800,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "luxemoon-nano-botox-hair-set",
+  "name": "Nano Botox 3-Piece Hair Set",
+  "brandSlug": "luxemoon",
+  "brandName": "LuxeMoon",
+  "categorySlug": "hair-care",
+  "concernSlugs": [
+   "hair"
+  ],
+  "description": "A repair and smoothing set: 500ml shampoo, 500ml hair mask and 100ml hair serum.",
+  "highlights": [
+   "Shampoo 500ml",
+   "Hair mask 500ml",
+   "Hair serum 100ml"
+  ],
+  "benefits": [
+   "Helps repair dry, damaged hair",
+   "Smooths frizz and adds shine",
+   "Softer, more manageable hair",
+   "Helps reduce breakage"
+  ],
+  "howToUse": [
+   "Wash with the shampoo.",
+   "Apply the mask to damp hair and leave a few minutes.",
+   "Rinse well.",
+   "Finish with serum on damp or dry hair."
+  ],
+  "aliases": [
+   "hair botox set"
+  ],
+  "variants": [
+   {
+    "sku": "KS-00057748",
+    "label": "",
+    "price": 3500,
+    "compareAtPrice": 5000,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/luxemoon-nano-botox-3-products-set-shampoo-hair-serum-hair-mask-1.webp",
+      "width": 1080,
+      "height": 1080,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/luxemoon-nano-botox-3-products-set-shampoo-hair-serum-hair-mask-2.webp",
+      "width": 1080,
+      "height": 1080,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/luxemoon-nano-botox-3-products-set-shampoo-hair-serum-hair-mask-3.webp",
+      "width": 1080,
+      "height": 1080,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "got2b-glued-spiking-glue",
+  "name": "Glued Styling Spiking Glue",
+  "brandSlug": "got2b",
+  "brandName": "got2b",
+  "categorySlug": "hair-care",
+  "concernSlugs": [
+   "hair"
+  ],
+  "description": "An ultra-strong styling gel for spikes and sculpted shapes that still washes out easily.",
+  "highlights": [
+   "Ultra strong hold"
+  ],
+  "benefits": [
+   "Holds bold styles firmly",
+   "Great for sculpting and defining",
+   "Washes out easily"
+  ],
+  "howToUse": [
+   "Apply a little to dry or damp hair.",
+   "Work through sections.",
+   "Shape and let it set."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00075501",
+    "label": "35g",
+    "price": 1100,
+    "compareAtPrice": 1600,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/got2b-glued-styling-spiking-glue-35g-1.webp",
+      "width": 1013,
+      "height": 1013,
+      "whiteBackground": false
+     },
+     {
+      "src": "/products/got2b-glued-styling-spiking-glue-35g-3.webp",
+      "width": 1013,
+      "height": 1013,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "medicube-collagen-night-wrapping-mask",
+  "name": "Collagen Night Wrapping Mask",
+  "brandSlug": "medicube",
+  "brandName": "Medicube",
+  "categorySlug": "masks-treatments",
+  "concernSlugs": [
+   "ageing"
+  ],
+  "description": "An overnight peel-off mask that seals in moisture for smoother, plumper skin by morning.",
+  "highlights": [
+   "Collagen extract",
+   "Niacinamide",
+   "Ceramide NP"
+  ],
+  "benefits": [
+   "Overnight hydration",
+   "Improves the look of firmness",
+   "Smooths rough texture",
+   "Helps with dullness"
+  ],
+  "howToUse": [
+   "Apply an even layer as your last evening step, avoiding eyes, brows and lips.",
+   "Let it dry fully before sleeping.",
+   "Peel off or rinse in the morning.",
+   "Use 2 to 3 times a week."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00082499",
+    "label": "75ml",
+    "price": 2450,
+    "compareAtPrice": 3150,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/medicube-collagen-night-wrapping-mask-75ml-1.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": true
+     },
+     {
+      "src": "/products/medicube-collagen-night-wrapping-mask-75ml-2.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "medicube-zero-pore-pad",
+  "name": "Zero Pore Pad 2.0",
+  "brandSlug": "medicube",
+  "brandName": "Medicube",
+  "categorySlug": "masks-treatments",
+  "concernSlugs": [],
+  "description": "Dual-textured toner pads with AHA and BHA for dead skin, excess oil and the look of pores. 70 pads.",
+  "highlights": [
+   "AHA and BHA",
+   "Panthenol",
+   "70 pads"
+  ],
+  "benefits": [
+   "Removes dead skin and build-up",
+   "Helps clear excess oil",
+   "Improves the look of blackheads and pores",
+   "Smooths rough texture"
+  ],
+  "howToUse": [
+   "After cleansing, sweep with the embossed side.",
+   "Flip and finish with the smooth side.",
+   "Pat in, then moisturise.",
+   "Start 2 to 3 times a week, with sunscreen by day."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00082497",
+    "label": "",
+    "price": 3000,
+    "compareAtPrice": 3700,
+    "stockStatus": "out_of_stock",
+    "images": [
+     {
+      "src": "/products/medicube-zero-pore-pad-20-70-pads-1.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": true
+     },
+     {
+      "src": "/products/medicube-zero-pore-pad-20-70-pads-2.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "jejuby-gluta-rice-clay-mask",
+  "name": "Gluta Rice Clay Mask",
+  "brandSlug": "jejuby",
+  "brandName": "Jejuby",
+  "categorySlug": "masks-treatments",
+  "concernSlugs": [
+   "pigmentation"
+  ],
+  "optionName": "Size",
+  "description": "A creamy wash-off mask with glutathione, rice powder and mandelic acid to refresh dull, oily skin.",
+  "highlights": [
+   "Glutathione",
+   "Rice powder",
+   "Mandelic acid"
+  ],
+  "benefits": [
+   "Removes dead skin cells",
+   "Absorbs excess oil",
+   "Helps brighten dull skin",
+   "Supports the skin barrier"
+  ],
+  "howToUse": [
+   "Apply evenly to clean, dry skin, avoiding eyes and lips.",
+   "Leave 5 to 10 minutes.",
+   "Rinse with lukewarm water.",
+   "Use once or twice a week."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00081687",
+    "label": "50g",
+    "price": 1625,
+    "compareAtPrice": 2125,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/jejuby-gluta-rice-clay-mask-50g-face-mask-1.webp",
+      "width": 800,
+      "height": 800,
+      "whiteBackground": false
+     }
+    ]
+   },
+   {
+    "sku": "KS-00081688",
+    "label": "100g",
+    "price": 2750,
+    "compareAtPrice": 3450,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/jejuby-gluta-rice-clay-mask-100g-face-mask-1.webp",
+      "width": 797,
+      "height": 797,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "anua-pdrn-hyaluronic-capsule-mist",
+  "name": "PDRN 100 Hyaluronic Acid Capsule Mist",
+  "brandSlug": "anua",
+  "brandName": "Anua",
+  "categorySlug": "masks-treatments",
+  "concernSlugs": [
+   "acne",
+   "ageing"
+  ],
+  "description": "A fine oil and essence mist that gives an instant drink of moisture and a dewy finish.",
+  "highlights": [
+   "2,000ppm PDRN",
+   "Hyaluronic acid",
+   "Hydrolysed collagen"
+  ],
+  "benefits": [
+   "Instant, lasting hydration",
+   "Helps maintain the moisture barrier",
+   "Refreshes without disturbing makeup",
+   "Comfortable, non-greasy"
+  ],
+  "howToUse": [
+   "Hold 10 to 20cm from your face.",
+   "Close your eyes and mist evenly.",
+   "Use after cleansing, during the day or over makeup."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00082502",
+    "label": "100ml",
+    "price": 3000,
+    "compareAtPrice": 3900,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/anua-pdrn-100-hyaluronic-acid-hydrating-capsule-mist-100ml-2.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "dior-backstage-glow-face-palette",
+  "name": "Backstage Glow Face Palette, 001 Universal",
+  "brandSlug": "dior",
+  "brandName": "Dior",
+  "categorySlug": "makeup",
+  "concernSlugs": [],
+  "description": "Four shades in one: two highlighters and two blushes, from a soft natural glow to something bolder.",
+  "highlights": [
+   "2 highlighters",
+   "2 blushes"
+  ],
+  "benefits": [],
+  "howToUse": [],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00082571",
+    "label": "",
+    "price": 9500,
+    "compareAtPrice": 11500,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/dior-backstage-glow-face-palette-001-universal-1.webp",
+      "width": 760,
+      "height": 760,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "charlotte-tilbury-airbrush-flawless-setting-spray",
+  "name": "Airbrush Flawless Setting Spray",
+  "brandSlug": "charlotte-tilbury",
+  "brandName": "Charlotte Tilbury",
+  "categorySlug": "makeup",
+  "concernSlugs": [],
+  "description": "A fine, alcohol-free mist that keeps makeup in place with a fresh, natural finish.",
+  "highlights": [
+   "Alcohol-free"
+  ],
+  "benefits": [
+   "Helps extend makeup wear",
+   "Helps stop melting and fading",
+   "Smooth-looking finish",
+   "For everyday use"
+  ],
+  "howToUse": [
+   "Shake well.",
+   "Hold 6 to 8 inches away.",
+   "Close your eyes and mist over finished makeup.",
+   "Let it air dry."
+  ],
+  "aliases": [
+   "CT setting spray"
+  ],
+  "variants": [
+   {
+    "sku": "KS-00076221",
+    "label": "100ml",
+    "price": 6500,
+    "compareAtPrice": 8000,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/charlotte-tilbury-airbrush-flawless-setting-spray-100ml-1.webp",
+      "width": 1100,
+      "height": 1100,
+      "whiteBackground": true
+     },
+     {
+      "src": "/products/charlotte-tilbury-airbrush-flawless-setting-spray-100ml-2.webp",
+      "width": 660,
+      "height": 660,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "urban-decay-all-nighter-setting-spray",
+  "name": "All Nighter Setting Spray",
+  "brandSlug": "urban-decay",
+  "brandName": "Urban Decay",
+  "categorySlug": "makeup",
+  "concernSlugs": [],
+  "description": "A long-wear setting mist that keeps base and colour looking fresh all day.",
+  "highlights": [],
+  "benefits": [
+   "Helps extend makeup wear",
+   "Helps prevent fading and transfer",
+   "Suitable for all skin types"
+  ],
+  "howToUse": [
+   "Shake well.",
+   "Hold 8 to 10 inches away.",
+   "Close your eyes and mist over finished makeup.",
+   "Let it air dry."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00076222",
+    "label": "118ml",
+    "price": 5100,
+    "compareAtPrice": 6600,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/urban-decay-all-nighter-setting-spray-118ml-1.webp",
+      "width": 940,
+      "height": 940,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "nars-natural-radiant-longwear-foundation",
+  "name": "Natural Radiant Longwear Foundation",
+  "brandSlug": "nars",
+  "brandName": "NARS",
+  "categorySlug": "makeup",
+  "concernSlugs": [],
+  "optionName": "Shade",
+  "description": "A breathable, buildable medium-to-full foundation with a natural radiant finish and up to 16 hours of wear.",
+  "highlights": [
+   "Up to 16 hours",
+   "Medium to full coverage"
+  ],
+  "benefits": [
+   "Buildable coverage",
+   "Natural radiant finish",
+   "Sweat and fade resistant",
+   "Lightweight and breathable"
+  ],
+  "howToUse": [
+   "Shake well.",
+   "Dot onto the centre of the face.",
+   "Blend outwards with fingers, sponge or brush.",
+   "Let it settle before judging the shade."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00074328",
+    "label": "Gobi L3",
+    "note": "Light, with warm undertones and a light yellow tone.",
+    "price": 7300,
+    "compareAtPrice": 9000,
+    "stockStatus": "out_of_stock",
+    "images": [
+     {
+      "src": "/products/nars-gobi-natural-radiant-longwear-foundation-gobi-l3-30ml-1.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": true
+     }
+    ]
+   },
+   {
+    "sku": "KS-00074327",
+    "label": "Fiji L5",
+    "note": "Light to medium, with warm yellow undertones.",
+    "price": 7300,
+    "compareAtPrice": 9000,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/nars-fiji-natural-radiant-longwear-foundation-fiji-l5-30ml-1.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": true
+     },
+     {
+      "src": "/products/nars-fiji-natural-radiant-longwear-foundation-fiji-l5-30ml-3.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": true
+     }
+    ]
+   },
+   {
+    "sku": "KS-00074329",
+    "label": "Punjab M1",
+    "note": "Medium, with warm undertones and a golden tone.",
+    "price": 7300,
+    "compareAtPrice": 9000,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/nars-punjab-natural-radiant-longwear-foundation-punjab-m1-30ml-1.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": true
+     }
+    ]
+   },
+   {
+    "sku": "KS-00074337",
+    "label": "Barcelona M4",
+    "note": "Medium to medium-deep, with warm undertones and a peach tone.",
+    "price": 7300,
+    "compareAtPrice": 9000,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/nars-barcelona-natural-radiant-longwear-foundation-barcelona-m4-30ml-1.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "huda-beauty-easy-blur-foundation",
+  "name": "Easy Blur Natural Airbrush Foundation",
+  "brandSlug": "huda-beauty",
+  "brandName": "Huda Beauty",
+  "categorySlug": "makeup",
+  "concernSlugs": [],
+  "optionName": "Shade",
+  "description": "A light foundation with niacinamide that blurs the look of pores for a soft, airbrushed finish.",
+  "highlights": [
+   "Niacinamide",
+   "Non-comedogenic"
+  ],
+  "benefits": [
+   "Medium, buildable coverage",
+   "Blurs the look of pores",
+   "Smooths the look of texture",
+   "Light and breathable"
+  ],
+  "howToUse": [
+   "Shake well.",
+   "Apply a little to the face.",
+   "Blend with brush, sponge or fingers.",
+   "Build coverage where needed."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00074338",
+    "label": "Custard 220N",
+    "note": "A neutral-toned shade.",
+    "price": 6000,
+    "compareAtPrice": 7700,
+    "stockStatus": "out_of_stock",
+    "images": [
+     {
+      "src": "/products/huda-beauty-custard-easy-blur-natural-airbrush-foundation-custard-220n-30ml-1.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": true
+     }
+    ]
+   },
+   {
+    "sku": "KS-00074340",
+    "label": "Latte 300N",
+    "note": "A medium shade with neutral undertones.",
+    "price": 6000,
+    "compareAtPrice": 7700,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/huda-beauty-latte-easy-blur-natural-airbrush-foundation-latte-300n-30ml-1.webp",
+      "width": 1023,
+      "height": 1023,
+      "whiteBackground": true
+     }
+    ]
+   },
+   {
+    "sku": "KS-00074341",
+    "label": "Amaretti 310N",
+    "note": "For medium skin tones with golden undertones.",
+    "price": 6000,
+    "compareAtPrice": 7700,
+    "stockStatus": "out_of_stock",
+    "images": [
+     {
+      "src": "/products/huda-beauty-amaretti-easy-blur-natural-airbrush-foundation-amaretti-310n-30ml-1.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "huda-beauty-blush-filter-liquid-blush",
+  "name": "Blush Filter Liquid Blush",
+  "brandSlug": "huda-beauty",
+  "brandName": "Huda Beauty",
+  "categorySlug": "makeup",
+  "concernSlugs": [],
+  "optionName": "Shade",
+  "description": "A pigmented liquid blush that blends into a soft-focus, luminous flush.",
+  "highlights": [
+   "4.5ml"
+  ],
+  "benefits": [
+   "Highly pigmented and buildable",
+   "Soft-focus finish",
+   "Easy to blend",
+   "Long-lasting colour"
+  ],
+  "howToUse": [
+   "Dot 1 to 3 times on the cheeks.",
+   "Blend with fingers, brush or sponge.",
+   "Build for more colour.",
+   "Set with powder if you like."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00076219",
+    "label": "Bubble Gum",
+    "note": "A fresh baby pink.",
+    "price": 3600,
+    "compareAtPrice": 4800,
+    "stockStatus": "out_of_stock",
+    "images": [
+     {
+      "src": "/products/huda-beauty-blush-filter-liquid-blush-bubble-gum-45ml-1.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": true
+     }
+    ]
+   },
+   {
+    "sku": "KS-00076220",
+    "label": "Intense Guava",
+    "note": "A vibrant warm coral pink.",
+    "price": 3800,
+    "compareAtPrice": 4800,
+    "stockStatus": "out_of_stock",
+    "images": [
+     {
+      "src": "/products/huda-beauty-blush-filter-liquid-blush-intense-guava-45ml-1.webp",
+      "width": 1200,
+      "height": 1200,
+      "whiteBackground": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "huda-beauty-easy-bake-loose-powder",
+  "name": "Easy Bake Loose Baking & Setting Powder",
+  "brandSlug": "huda-beauty",
+  "brandName": "Huda Beauty",
+  "categorySlug": "makeup",
+  "concernSlugs": [],
+  "optionName": "Shade",
+  "description": "A finely milled powder that sets makeup, controls shine and smooths the look of pores.",
+  "highlights": [
+   "Loose powder"
+  ],
+  "benefits": [
+   "Sets makeup for longer wear",
+   "Helps control shine",
+   "Blurs the look of pores and fine lines",
+   "Lightweight"
+  ],
+  "howToUse": [
+   "Press or dust on with a puff or fluffy brush.",
+   "To bake, apply a thicker layer, wait a few minutes, then brush off.",
+   "Use alone or over foundation and concealer."
+  ],
+  "aliases": [],
+  "variants": [
+   {
+    "sku": "KS-00075503",
+    "label": "Banana Bread",
+    "note": "Warm yellow, to brighten under the eyes.",
+    "price": 5300,
+    "compareAtPrice": 7000,
+    "stockStatus": "in_stock",
+    "images": [
+     {
+      "src": "/products/huda-beauty-easy-bake-loose-baking-setting-powder-banana-bread-20g-1.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": true
+     }
+    ]
+   },
+   {
+    "sku": "KS-00075502",
+    "label": "Pound Cake",
+    "note": "Light to medium, with warm yellow undertones.",
+    "price": 5300,
+    "compareAtPrice": 7000,
+    "stockStatus": "out_of_stock",
+    "images": [
+     {
+      "src": "/products/huda-beauty-easy-bake-loose-baking-setting-powder-pound-cake-1.webp",
+      "width": 1024,
+      "height": 1024,
+      "whiteBackground": true
+     }
+    ]
+   }
+  ]
+ }
+]
