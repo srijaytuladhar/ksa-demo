@@ -25,6 +25,7 @@ export const metadata: Metadata = {
   description,
   openGraph: { type: "website", siteName: "KSA Korean Skin Aesthetic", locale: "en_US", description },
   twitter: { card: "summary_large_image" },
+  verification: { google: "LW0hY6ENgdnXloPEgULgrM_-09N6fMzPH-HMbDCaOm0" },
   // Prototype: kept out of search engines so it does not compete with the live shop.
   robots: { index: false, follow: false },
 };
